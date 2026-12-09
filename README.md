@@ -1,98 +1,41 @@
-# Hi, I'm Aiman Radji 👋
+# Hi, I’m Aiman Radji
 
-🎓 *Data Science Student* from *Togo, currently studying in **Saudi Arabia*.
+**Data Science Student · Applied AI & Machine Learning · Software Development**
 
-I am passionate about *Data Science, **Data Analysis, **Data Visualization, **Machine Learning, and **Artificial Intelligence*. My goal is to use data to solve real-world challenges and contribute to sustainable development in Africa and beyond.
+I build projects in data analysis, machine learning and software engineering, with an interest in research and technology for sustainable development.
 
----
+## Featured projects
 
-## 🌍 About Me
+| Project | Focus |
+| --- | --- |
+| [Machine-Learning-Project](https://github.com/AimanRadji-02/Machine-Learning-Project) | Applied machine learning |
+| [Student-Performance-Analysis](https://github.com/AimanRadji-02/Student-Performance-Analysis) | Educational data analysis |
+| [ecommerce-sales-analysis-sql](https://github.com/AimanRadji-02/ecommerce-sales-analysis-sql) | E-commerce analysis with MySQL |
+| [UniRide-Website](https://github.com/AimanRadji-02/UniRide-Website) | University carpooling platform |
+| [Netflix-Data-Analysis](https://github.com/AimanRadji-02/Netflix-Data-Analysis) | Exploratory analysis of entertainment data |
+| [School-Management-System](https://github.com/AimanRadji-02/School-Management-System) | Java object-oriented programming project |
 
-- 🇹🇬 Togolese student currently studying in Saudi Arabia
-- 📚 Bachelor's student in Data Science
-- 📊 Interested in Data Analysis, Data Visualization, Machine Learning and AI
-- 🔐 Certified in Cybersecurity Fundamentals
-- 🤝 Community volunteer
-- 🎯 Aspiring to pursue a fully funded Master's degree at a world-class university
+## Experience
 
----
+- Machine Learning Intern — Codveda Technologies (2026)
+- Data Analyst Intern — Afriment (2026)
+- AI & Data Analytics Intern — InAmigos Foundation (2026)
 
-## 💻 Technical Skills
+## Technical toolkit
 
-### Programming
-- Python
-- SQL
+- **Languages:** Python, SQL, Java
+- **Data & ML:** pandas, NumPy, scikit-learn, Jupyter, Matplotlib
+- **Analytics:** Power BI, DAX, MySQL
+- **Development:** Flask, SQLite, Git, GitHub
 
-### Data Science
-- Data Analysis
-- Data Visualization
-- Pandas
-- NumPy
-- Matplotlib
-- Statistics
+## Learning & research interests
 
-### Tools
-- Git
-- GitHub
-- Jupyter Notebook
-- Visual Studio Code
-- Power BI (Learning)
+- Accepted into KAUST Academy AI Specialization 2026–2027
+- Statistical modeling, model evaluation and reproducible analysis
+- Data-driven solutions for sustainable development
 
-### Other
-- Cybersecurity Fundamentals
+## Explore
 
----
+[Public repositories](https://github.com/AimanRadji-02?tab=repositories)
 
-## 📜 Certifications
-
-### Coursera
-- Python Basics
-- Python Functions, Files and Dictionaries
-- Python Classes and Inheritance
-- Data Collection and Processing with Python
-- Foundations: Data, Data, Everywhere
-- Ask Questions to Make Data-Driven Decisions
-
-### Other Certifications
-- Introduction to Cybersecurity — University of Najran
-- Community Engagement Volunteer — Alfozan Academy
-
----
-
-## 🚀 Current Goals
-
-- Build high-quality Data Science projects
-- Strengthen my Python and SQL skills
-- Contribute to Open Source projects
-- Secure an international internship
-- Earn a fully funded Master's scholarship
-
----
-
-## 📂 Featured Projects
-
-🚧 I am currently building projects in:
-
-- Data Analysis
-- Data Visualization
-- Machine Learning
-- Python Automation
-
-More projects will be added soon.
-
----
-
-## 🌱 Currently Learning
-
-- Machine Learning
-- Power BI
-- Advanced Python
-- Statistics
-- Open Source Collaboration
-
-## 🤝 Let's Connect
-
-- LinkedIn: *https://www.linkedin.com/in/aiman-radji-a5123729a/*
-- Email: *aimanradji02@gmail.com*
-
-> *"Learning continuously, building with purpose, and creating impact through data."*
+<!-- Add the portfolio URL after deployment. -->
