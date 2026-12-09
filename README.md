@@ -17,9 +17,9 @@ I build projects in data analysis, machine learning and software engineering, wi
 
 ## Experience
 
-- Machine Learning Intern — Codveda Technologies (2026)
-- Data Analyst Intern — Afriment (2026)
-- AI & Data Analytics Intern — InAmigos Foundation (2026)
+- Machine Learning Intern — Codveda Technologies
+- Data Analyst Intern — Afriment 
+- AI & Data Analytics Intern — InAmigos Foundation 
 
 ## Technical toolkit
 
